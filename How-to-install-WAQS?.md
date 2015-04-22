@@ -1,1 +1,0 @@
-If you have VS 2013 but not VS 2015 on your machine, you first have to install Microsoft Build Tools 2015 http://www.microsoft.com/en-us/download/details.aspx?id=44931
