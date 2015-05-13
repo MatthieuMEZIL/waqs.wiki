@@ -1,1 +1,1 @@
-In order to learn how to use WAQS, I created a [a serie of workshops](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/00-Create-a-Web-Application-with-an-edmx)
+In order to learn how to use WAQS, you can work on [these workshops](https://github.com/MatthieuMEZIL/waqs-workshops/wiki/00-Create-a-Web-Application-with-an-edmx)
